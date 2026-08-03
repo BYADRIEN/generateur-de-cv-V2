@@ -15,7 +15,7 @@ export default function Header() {
         
         {/* 1. Logo / Nom d'artiste */}
         <a 
-          href="#" 
+          href="/" 
           className="text-2xl font-extrabold tracking-widest uppercase bg-gradient-to-r from-purple-500 to-pink-500 bg-clip-text text-transparent"
         >
           DJ DJETTE
