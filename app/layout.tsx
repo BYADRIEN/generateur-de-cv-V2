@@ -1,15 +1,23 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import Header from "../components/header/Header";
+import Footer from "../components/footer/Footer";
+import Hero from "../components/hero";
+import Music from "../components/music";
+import Dates from "../components/dates";
+import Booking from "../components/booking";
+import Bio from "../components/bio"
+
 import "./globals.css";
 
 const geistSans = Geist({
-  variable: "--font-geist-sans",
   subsets: ["latin"],
+  variable: "--font-geist-sans",
 });
 
 const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
   subsets: ["latin"],
+  variable: "--font-geist-mono",
 });
 
 export const metadata: Metadata = {
@@ -27,7 +35,18 @@ export default function RootLayout({
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+        <main className="flex-1">
+           <Header />
+           <Hero />
+            <Bio />
+           <Music />
+           <Dates />
+           <Booking />
+          {children}
+            <Footer />
+          </main>
+      </body>
     </html>
   );
 }
