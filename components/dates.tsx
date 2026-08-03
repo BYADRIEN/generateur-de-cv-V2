@@ -1,6 +1,6 @@
 export default function Dates() {
   return (
-    <section className="bg-slate-950 text-white py-20 px-6 md:px-12">
+    <section className="bg-slate-950 text-white py-20 px-6 md:px-12" id="dates">
       <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
         
         {/* COLONNE GAUCHE : Titre et liste des dates */}

@@ -3,7 +3,7 @@ import ContactForm from './ContactForm';
 export default function dates(){
   return (
     // 👈 AJOUTE id="contact" ET scroll-mt-10 ICI
-    <section id="contact" className="relative w-full h-[80vh] flex items-center justify-center text-center overflow-hidden bg-black scroll-mt-10">
+    <section id="booking" className="relative w-full h-[80vh] flex items-center justify-center text-center overflow-hidden bg-black scroll-mt-10">
       
       {/* 1. IMAGE D'ARRIÈRE-PLAN AVEC OPACITÉ */}
       <img
